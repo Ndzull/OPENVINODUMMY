@@ -1,0 +1,14 @@
+names:
+- blue-ball
+- purple-ball
+- red-ball
+nc: 3
+roboflow:
+  license: CC BY 4.0
+  project: bola-campuran
+  url: https://universe.roboflow.com/yolows-tusyp/bola-campuran/dataset/2
+  version: 2
+  workspace: yolows-tusyp
+test: ../test/images
+train: ../train/images
+val: ../valid/images
